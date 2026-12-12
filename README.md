@@ -30,4 +30,4 @@ flutter test
 
 ## Images
 
-Les photos viennent de Wikimedia Commons (licence CC0 ou domaine public).
+Les photos viennent de Wikimedia Commons
